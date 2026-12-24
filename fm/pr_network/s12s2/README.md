@@ -40,6 +40,8 @@ Output: four float32 tensors.
 **ProtoDUNE and SBND events were imaged with the learned ghost removal** of `../../{protodunehd,protodunevd,sbnd}/deghost_w9ft`, with stricter
 keep values than those folders' `levels.json`; they are in `images` of `mlpr.jsonnet`. With other images the network calls many good points ghosts.
 
-`e1.ts` is the exported file 59b4a539... without its debug records (source positions). Parameters and code are the same.
+`e1.ts` is the exported file 59b4a539... without its debug records (source positions). Parameters and code are the same. Checked on one
+real event each of ProtoDUNE-HD, ProtoDUNE-VD and SBND (CPU): network output and pieces are byte for byte those of the exported file
+(`pr_ml/docs/109_results/d109_freeze_S12_r3_add3_r2.md`, repository as below).
 
 Write-up: wcp-porting-validation, `pr_ml/docs/109_results/d109_freeze_S12_r3.md`.
